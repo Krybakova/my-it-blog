@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Мой IT-блог</title>
+    <link rel="icon" type="image/png" sizes="50x50" href="icon_site_50x50.png">
+    <link rel="stylesheet" href="styles/style.css">
+</head>
+<body>
+
+<a id="top"></a>
+
+<!-- Заголовок с иконкой -->
+<div>
+    <h1 style="display: flex; align-items: center; justify-content: center; gap: 5px;">
+        <img src="icon_site_50x50.png" alt=""> Мой IT-блог
+    </h1>
+</div>
+
+<!-- Заголовки h2, h3 обёрнутые в div class="section" -->
+<div class="section">
+    <h2>Заголовки</h2>
+    <hr>
+    <h3>Почему я выбрала программирование?</h3>
+    <h3>Мои любимые технологии</h3>
+        <h4>Python</h4>
+        <h4>Javascript</h4>
+        <h4>C++</h4>
+    <h3>Мои проекты</h3>
+    <h3>My project Python</h3>
+</div>
+
+<hr>
+
+<!-- Абзацы и форматирование -->
+<h2>Абзацы и форматирование</h2>
+<p><b>3 года</b> занимаюсь программированием. Это <i>очень увлекательно.</i></p>
+<p>Мой любимый язык - <b>Python</b>. <span class="highlight">Он отлично подходит для начинающих.</span></p>
+<p><b>Git</b> - <i>лучшая система контроля версий</i>. <span>Она позволяет отслеживать изменения в коде и работать в команде без страха что-то сломать.</span></p>
+<p><i>Главный навык программиста - </i><b>отладчик (debugger)</b>. <span>Он позволяет выполнять код по шагам и видеть где именно прячется ошибка.</span></p>
+
+<hr>
+
+<!-- Картинка с обтеканием -->
+<h2>Картинка с обтеканием</h2>
+<div class="img-wrap">
+    <img class="float-left" src="images/coding.jpg" alt="Программирование">
+    <p>Программирование развивает логическое мышление и учит решать сложные задачи. Этот текст будет обтекать картинку, потому что мы применим CSS.</p>
+</div>
+
+<div class="img-wrap">
+    <img class="float-right" src="images/testing.jpg" alt="Тестирование">
+    <p><b>Тестирование</b> - <i>неотъемлемая часть разработки</i>. <span>Оно помогает находить ошибки до того, как их увидят пользователи.</span> <b>Юнит-тесты</b> проверяют отдельные функции, а <i>интеграционные</i> - как части системы работают вместе. <span>Без автоматических тестов любой проект превращается в "шатающуюся башню из кода".</span></p>
+</div>
+
+<hr>
+
+<!-- Таблицы -->
+<h2>Таблицы</h2>
+<h3>Таблица расписания</h3>
+<div style="margin-top:5px; margin-bottom:40px;">
+    <!-- margin-top и margin-bottom — внешние отступы для элемента -->
+    <table border="1" cellspacing="0" cellpadding="10">
+        <!-- cellspacing="0" — убирает расстояние между ячейками -->
+        <!-- cellpadding="10" — задаёт расстояние от содержимого до границы ячейки -->
+        <thead>
+            <tr><th>День</th><th>Время</th><th>Занятие</th></tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>ПН</td>
+                <td colspan="2">Выходной (разбор домашних заданий)</td>
+                <!-- colspan="2" — объединяет 2 ячейки по горизонтали -->
+            </tr>
+            <tr>
+                <td>СР</td>
+                <td>18:00</td>
+                <td>HTML + CSS</td>
+            </tr>
+            <tr>
+                <td rowspan="2">ПТ</td>
+                <!-- rowspan="2" — объединяет 2 ячейки по вертикали -->
+                <td>16:00</td>
+                <td>JavaScript</td>
+            </tr>
+            <tr>
+                <td>18:00</td>
+                <td>Git и GitHub</td>
+            </tr>
+        </tbody>
+    </table>
+</div>
+
+<h3>Таблица сравнения языков программирования</h3>
+<div style="margin-top:5px; margin-bottom:40px;">
+    <table border="1" cellspacing="0" cellpadding="10">
+        <thead>
+            <tr>
+                <th>Язык</th>
+                <th colspan="2">Характеристика</th>
+                <th>Типизация</th>
+                <th>Популярность</th>
+            </tr>
+            <tr>
+                <th></th>
+                <th>Сложность</th>
+                <th>Скорость</th>
+                <th></th>
+                <th></th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Python</td>
+                <td>Низкая</td>
+                <td>Средняя</td>
+                <td>Динамическая</td>
+                <td>1 место</td>
+            </tr>
+            <tr>
+                <td rowspan="2">Java</td>
+                <td>Средняя</td>
+                <td>Высокая</td>
+                <td rowspan="2">Статическая (строгая)</td>
+                <td rowspan="2">3 место</td>
+            </tr>
+            <tr>
+                <td colspan="2"><i>Корпоративный стандарт для бэкенда</i></td>
+            </tr>
+            <tr>
+                <td colspan="5"><i>Чем выше сложность - тем дольше учить, но больше контроль над памятью</i></td>
+            </tr>
+        </tbody>
+    </table>
+</div>
+
+<hr>
+
+<!-- Блочная модель -->
+<h2>Учимся работать с блоками</h2>
+<div class="block-demo">
+    <div class="box box-1">
+        <h3>Блок 1</h3>
+        <p>У этого блока <b>margin: 20px</b> (отступ от соседей) и <b>padding: 10px</b> (внутренний отступ)</p>
+    </div>
+    <div class="box box-2">
+        <h3>Блок 2</h3>
+        <p>У этого блока <b>margin: 10px</b> и <b>padding: 25px</b>. Внутренний отступ больше - текст "дышит".</p>
+    </div>
+    <div class="box box-3">
+        <h3>Блок 3</h3>
+        <p>У этого блока <b>margin: 30px 10px</b> (верх/низ 30px, право/лево 10px) и <b>padding: 5px 20px</b>.</p>
+    </div>
+</div>
+
+<hr>
+
+<!-- Интерактивные элементы (наведи мышкой) -->
+<h2>Интерактивные элементы (просто наведи мышкой)</h2>
+<div class="interactive-demo">
+    <div id="special-card" class="card">
+        <h3>Уникальная карточка (id="special-card")</h3>
+        <p>У этой карточки есть уникальный идентификатор. На странице такой id может быть только один.</p>
+        <p class="small-note">При наведении меняется фон и размер.</p>
+    </div>
+    <div class="card hover-effect-1">
+        <h3>Эффект 1. Увеличение.</h3>
+        <p>При наведении эта карточка увеличится на 5%.</p>
+    </div>
+    <div class="card hover-effect-2">
+        <h3>Эффект 2. Смена фона и тень.</h3>
+        <p>При наведении появляется тень и меняется цвет фона.</p>
+    </div>
+    <div class="card hover-effect-3">
+        <h3>Эффект 3. Плавное появление рамки.</h3>
+        <p>При наведении появляется неоновая рамка.</p>
+    </div>
+    <!-- Четвёртая карточка с собственным эффектом (требование п.37.2) -->
+    <div class="card hover-effect-4">
+        <h3>Эффект 4. Поворот и обесцвечивание.</h3>
+        <p>При наведении эта карточка поворачивается и становится чёрно-белой.</p>
+    </div>
+</div>
+
+<p class="demo-link">
+    <a href="#" id="demo-hover-link">Наведи на меня курсор →</a>
+</p>
+
+<hr>
+
+<!-- Списки -->
+<h3>Списки</h3>
+<h2 id="goals">Мои цели в IT:</h2>
+<ul>
+    <li>Выучить JavaScript</li>
+    <li>Научиться работать с базами данных</li>
+    <li>Создать свой первый pet-проект</li>
+</ul>
+
+<hr>
+
+<h2>Как посмотреть изменения в репозитории на GitHub:</h2>
+<ol>
+    <li>Открой свой репозиторий на GitHub;</li>
+    <li>Нажми на ссылку с количеством коммитов (например, "3 commits") вверху страницы;</li>
+    <li>Либо нажми на вкладку <b>Commits</b>;</li>
+    <li>Нажми на хэш коммита (например, a1b2c3d), чтобы увидеть, что именно изменилось.</li>
+</ol>
+
+<hr>
+
+<!-- Полезные ссылки -->
+<h2>Полезные IT-ресурсы</h2>
+<ul>
+    <li><a href="https://github.com" target="_blank">GitHub — платформа для разработчиков</a></li>
+    <li><a href="https://stackoverflow.com" target="_blank">Stack Overflow — ответы на любые вопросы</a></li>
+    <li><a href="#goals">Мои цели в IT</a> (ссылка на другой раздел страницы)</li>
+    <li><a href="mailto:my.it.email@example.com">Написать мне письмо</a></li>
+</ul>
+
+<hr>
+
+<!-- Форма подписки -->
+<h2>📬 Подпишись на IT-дайджест</h2>
+<form action="#" method="post" class="subscribe-form">
+    <label for="name">Имя:</label>
+    <input type="text" id="name" name="name" placeholder="Введите ваше имя" required>
+    <br><br>
+    
+    <label for="email">Email:</label>
+    <input type="email" id="email" name="email" placeholder="your@email.com" required>
+    <br><br>
+    
+    <label for="tech">Любимая технология:</label>
+    <select id="tech" name="tech">
+        <option value="python">Python</option>
+        <option value="javascript">JavaScript</option>
+        <option value="html-css">HTML/CSS</option>
+        <option value="java">Java</option>
+    </select>
+    <br><br>
+    
+    <p>Выберите формат рассылки:</p>
+    <input type="radio" id="daily" name="frequency" value="daily">
+    <label for="daily">Ежедневно</label>
+    <input type="radio" id="weekly" name="frequency" value="weekly" checked>
+    <label for="weekly">Раз в неделю</label>
+    <br><br>
+    
+    <input type="checkbox" id="agree" required>
+    <label for="agree">Я согласен получать новости на указанный email</label>
+    <br><br>
+    
+    <button type="submit">Подписаться</button>
+</form>
+
+<!-- Футер с фамилией студента -->
+<footer style="text-align: center; margin-top: 40px; padding: 15px; color: #666; border-top: 1px solid #ccc;">
+    © 2026, Студент: Рыбакова Ксения Эдуардовна, группа 325
+</footer>
+
+<!-- Кнопка наверх -->
+<p style="text-align: center; margin-top: 20px;">
+    <a href="#top" class="up-button">⬆ Наверх страницы</a>
+</p>
+
+</body>
+</html>
